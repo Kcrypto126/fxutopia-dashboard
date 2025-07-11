@@ -27,7 +27,7 @@ export default function SidebarMainContent() {
         title: "Home",
         icon: IconHome,
         iconFill: IconHomeFill,
-        href: "/home",
+        href: "/",
       },
       {
         title: "Dashboard",
