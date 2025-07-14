@@ -1,7 +1,7 @@
 import React from "react";
 
 import ProtectedCardContainer from "@/components/features/protected/ProtectedCardContainer";
-import HomeTradesItem from "@/components/features/protected/home/HomeTradesItem";
+import HomeTradesItem from "@/components/features/protected/home/homeStatus/HomeTradesItem";
 import { Separator } from "@/components/ui/separator";
 import { Text18 } from "@/components/ui/typography";
 
