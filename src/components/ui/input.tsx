@@ -9,15 +9,23 @@ import { cn } from "@/lib/utils";
 interface InputProps extends React.ComponentProps<"input"> {
   icon?: React.ReactNode;
   isPassword?: boolean;
+  backIcon?: React.ReactNode;
 }
 
-function Input({ className, type, icon, isPassword, ...props }: InputProps) {
+function Input({
+  className,
+  type,
+  icon,
+  isPassword,
+  backIcon,
+  ...props
+}: InputProps) {
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
 
   const baseInputStyles =
     "bg-transparent outline-none placeholder:text-white/60 text-sm md:text-md font-regular disabled:cursor-not-allowed disabled:opacity-50";
 
-  if (icon || isPassword) {
+  if (icon || isPassword || backIcon) {
     return (
       <div
         className={cn(
@@ -31,7 +39,7 @@ function Input({ className, type, icon, isPassword, ...props }: InputProps) {
         <input
           type={isPassword && !isPasswordVisible ? "password" : "text"}
           data-slot="input"
-          className={cn("flex-1", baseInputStyles)}
+          className={cn("flex-1 shrink-0", baseInputStyles)}
           {...props}
         />
         {isPassword && (
@@ -46,6 +54,7 @@ function Input({ className, type, icon, isPassword, ...props }: InputProps) {
             )}
           </div>
         )}
+        {backIcon && backIcon}
       </div>
     );
   }
