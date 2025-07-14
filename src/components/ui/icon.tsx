@@ -3961,3 +3961,41 @@ export function IconSend({ width, height, ...props }: IconProps) {
     </svg>
   );
 }
+
+export function IconCircle({ width, height, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={width}
+      height={height}
+      viewBox="0 0 2 3"
+      fill="none"
+      {...props}
+    >
+      <circle opacity="0.4" cx="0.999023" cy="1.87231" r="1" fill="white" />
+    </svg>
+  );
+}
+
+export function IconChevronRight({ width, height, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={width}
+      height={height}
+      viewBox="0 0 20 21"
+      fill="none"
+      {...props}
+    >
+      <g opacity="0.4">
+        <path
+          d="M7.5 5.87231C7.5 5.87231 12.5 9.55481 12.5 10.8723C12.5 12.1898 7.5 15.8723 7.5 15.8723"
+          stroke="white"
+          strokeWidth="1.25"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </g>
+    </svg>
+  );
+}

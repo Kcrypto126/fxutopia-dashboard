@@ -525,6 +525,28 @@ body {
     background: rgba(255, 255, 255, 0.6);
   }
 
+  .homeNewsScrollbar {
+    padding-right: 10px;
+  }
+
+  .homeNewsScrollbar::-webkit-scrollbar {
+    width: 2px;
+  }
+
+  .homeNewsScrollbar::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+  }
+
+  .homeNewsScrollbar::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .homeNewsScrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+
   /* Marquee animation */
   .marquee-container {
     position: relative;

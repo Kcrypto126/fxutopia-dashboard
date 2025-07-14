@@ -10,7 +10,7 @@ export default function HomeAIChat() {
       <div className="flex flex-col items-center gap-5 self-stretch">
         <Input
           placeholder="Ask me about market trends..."
-          className="w-full p-4 gap-3"
+          className="px-4 py-4 gap-3 border-none h-full"
           backIcon={<IconSend height={20} width={20} />}
         />
         <div className="flex justify-between items-center self-stretch">
