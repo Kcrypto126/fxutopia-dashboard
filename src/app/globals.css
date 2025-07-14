@@ -95,6 +95,12 @@ body {
   --sidebar-ring: oklch(0.708 0 0);
   --green: #3edc81;
   --blue: #0276db;
+  --popover-gradient: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.02) 0%,
+      rgba(255, 255, 255, 0.01) 100%
+    ),
+    #0d0d0d;
   --picton-blue: linear-gradient(180deg, #15b0f8 0%, #0276db 100%);
   --button-gradient: linear-gradient(
     180deg,
@@ -253,66 +259,6 @@ body {
     #0276db 12.03%,
     #30ce73 53.91%
   );
-  --card-instagram: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(254deg, rgba(174, 0, 77, 0.2) 0%, rgba(87, 3, 0, 0.2) 100%),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-youtube: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(
-      253deg,
-      rgba(184, 1, 0, 0.2) 0%,
-      rgba(66, 3, 0, 0.2) 100.84%
-    ),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-telegram: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(
-      254deg,
-      rgba(0, 155, 204, 0.2) 0%,
-      rgba(0, 40, 54, 0.2) 100%
-    ),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-discord: linear-gradient(
-      62deg,
-      rgba(255, 255, 255, 0) 25.33%,
-      rgba(255, 255, 255, 0.05) 65.76%,
-      rgba(255, 255, 255, 0) 88.46%
-    ),
-    linear-gradient(
-      74deg,
-      rgba(34, 39, 113, 0.2) 0%,
-      rgba(111, 101, 227, 0.2) 100.88%
-    ),
-    linear-gradient(
-      118deg,
-      rgba(255, 255, 255, 0.05) 0%,
-      rgba(255, 255, 255, 0) 91.35%
-    );
 }
 
 .dark {
@@ -350,6 +296,12 @@ body {
   --sidebar-ring: oklch(0.556 0 0);
   --green: #3edc81;
   --blue: #0276db;
+  --popover-gradient: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.02) 0%,
+      rgba(255, 255, 255, 0.01) 100%
+    ),
+    #0d0d0d;
   --picton-blue: linear-gradient(180deg, #15b0f8 0%, #0276db 100%);
   --button-gradient: linear-gradient(
     180deg,
@@ -450,56 +402,6 @@ body {
     #0276db 12.03%,
     #30ce73 53.91%
   );
-  --card-instagram: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(254deg, rgba(174, 0, 77, 0.2) 0%, rgba(87, 3, 0, 0.2) 100%),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-youtube: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(
-      253deg,
-      rgba(184, 1, 0, 0.2) 0%,
-      rgba(66, 3, 0, 0.2) 100.84%
-    ),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-telegram: linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0) 44.91%,
-      rgba(255, 255, 255, 0.05) 57.9%,
-      rgba(255, 255, 255, 0) 74.67%
-    ),
-    linear-gradient(
-      254deg,
-      rgba(0, 155, 204, 0.2) 0%,
-      rgba(0, 40, 54, 0.2) 100%
-    ),
-    linear-gradient(
-      242deg,
-      rgba(255, 255, 255, 0.05) 1.24%,
-      rgba(255, 255, 255, 0) 90.3%
-    );
-  --card-discord: linear-gradient(
-    62deg,
-    rgba(255, 255, 255, 0) 25.33%,
-    rgba(255, 255, 255, 0.05) 65.76%,
-    rgba(255, 255, 255, 0) 88.46%
-  );
 }
 
 @layer base {
@@ -513,6 +415,9 @@ body {
 }
 
 @layer components {
+  .bg-popover-gradient {
+    background: var(--popover-gradient);
+  }
   .bg-dark-gradient {
     background: var(--button-gradient);
   }
@@ -576,18 +481,6 @@ body {
   .bg-landing-pfs-partner-gradient {
     background: var(--landing-pfs-partner-gradient);
   }
-  .bg-card-instagram {
-    background: var(--card-instagram);
-  }
-  .bg-card-youtube {
-    background: var(--card-youtube);
-  }
-  .bg-card-telegram {
-    background: var(--card-telegram);
-  }
-  .bg-card-discord {
-    background: var(--card-discord);
-  }
   .hover\:bg-picton-blue-80:hover {
     background: linear-gradient(180deg, #40c8ff 0%, #1495ff 100%);
   }
@@ -608,6 +501,28 @@ body {
 
   .scrollbar-hide::-webkit-scrollbar {
     display: none;
+  }
+
+  .homeAI-scrollbar {
+    padding-right: 20px;
+  }
+
+  .homeAI-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .homeAI-scrollbar::-webkit-scrollbar-track {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .homeAI-scrollbar::-webkit-scrollbar-thumb {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.4);
+  }
+
+  .homeAI-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.6);
   }
 
   /* Marquee animation */

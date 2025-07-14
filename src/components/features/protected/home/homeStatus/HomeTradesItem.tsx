@@ -1,7 +1,7 @@
 import React from "react";
 
 import HomeTokenPair from "@/components/features/protected/home/HomeTokenPair";
-import HomeTradesItemBadge from "@/components/features/protected/home/HomeTradesItemBadge";
+import HomeTradesItemBadge from "@/components/features/protected/home/homeStatus/HomeTradesItemBadge";
 import {
   IconCancel,
   IconShield,

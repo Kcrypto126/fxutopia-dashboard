@@ -23,12 +23,13 @@ export default function NavbarActions() {
       </Button>
       <Select>
         <SelectTrigger className="border-none bg-dark-gradient cursor-pointer">
-          <SelectValue placeholder="Select a language" />
+          <SelectValue placeholder="Language" />
         </SelectTrigger>
         <SelectContent>
           <SelectGroup>
             <SelectItem value="uk">
               <IconUK width={20} height={20} />
+              English
             </SelectItem>
           </SelectGroup>
         </SelectContent>

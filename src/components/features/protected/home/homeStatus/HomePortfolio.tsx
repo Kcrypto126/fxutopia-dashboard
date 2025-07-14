@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 
 import ProtectedCardContainer from "@/components/features/protected/ProtectedCardContainer";
-import HomeTotalPortfolio from "@/components/features/protected/home/HomeTotalPortfolio";
+import HomeTotalPortfolio from "@/components/features/protected/home/homeStatus/HomeTotalPortfolio";
 import { Button } from "@/components/ui/button";
 import { IconAIMagic } from "@/components/ui/icon";
 

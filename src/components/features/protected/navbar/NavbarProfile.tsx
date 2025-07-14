@@ -21,7 +21,7 @@ export default function NavbarProfile() {
         className="!text-black bg-white font-[700] hover:bg-white/80 py-2"
       >
         Upgrade
-        <IconArrowUp width={20} height={20} />
+        <IconArrowUp width={20} height={20} color="black" />
       </Button>
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
@@ -31,9 +31,7 @@ export default function NavbarProfile() {
                 <AvatarImage src="https://github.com/shadcn.png" />
                 <AvatarFallback>CN</AvatarFallback>
               </Avatar>
-              <Label>
-                Reku
-              </Label>
+              <Label>Reku</Label>
               <PopularBadge className="flex justify-center items-center gap-2.5 p-[3px] absolute left-[21px] bottom-0 rounded-[3px]">
                 Pro
               </PopularBadge>
@@ -42,8 +40,6 @@ export default function NavbarProfile() {
           </div>
         </DropdownMenuTrigger>
         <DropdownMenuContent>
-          <DropdownMenuLabel>My Account</DropdownMenuLabel>
-          <DropdownMenuSeparator />
           <DropdownMenuItem>Profile</DropdownMenuItem>
           <DropdownMenuItem>Billing</DropdownMenuItem>
           <DropdownMenuItem>Team</DropdownMenuItem>

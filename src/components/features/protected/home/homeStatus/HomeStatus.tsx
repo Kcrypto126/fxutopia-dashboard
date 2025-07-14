@@ -1,7 +1,7 @@
 import React from "react";
 
-import HomePortfolio from "@/components/features/protected/home/HomePortfolio";
-import HomeTrades from "@/components/features/protected/home/HomeTrades";
+import HomePortfolio from "@/components/features/protected/home/homeStatus/HomePortfolio";
+import HomeTrades from "@/components/features/protected/home/homeStatus/HomeTrades";
 
 export default function HomeStatus() {
   return (
