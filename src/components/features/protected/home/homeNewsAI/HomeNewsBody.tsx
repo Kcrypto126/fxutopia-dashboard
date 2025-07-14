@@ -6,17 +6,47 @@ import { Separator } from "@/components/ui/separator";
 export default function HomeNewsBody() {
   return (
     <div className="flex flex-col items-start self-stretch py-2.5 gap-5 overflow-y-scroll homeNewsScrollbar">
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="AUD/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
       <Separator className="bg-white/10" />
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="JPY/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
       <Separator className="bg-white/10" />
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="EUR/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
       <Separator className="bg-white/10" />
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="GBP/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
       <Separator className="bg-white/10" />
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="CAD/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
       <Separator className="bg-white/10" />
-      <HomeNewsBodyItem />
+      <HomeNewsBodyItem
+        currency="AUD/USD"
+        time={5}
+        readTime={2}
+        source="TradingView"
+      />
     </div>
   );
 }

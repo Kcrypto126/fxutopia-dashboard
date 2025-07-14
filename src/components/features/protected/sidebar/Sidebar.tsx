@@ -5,9 +5,11 @@ import SidebarHeader from "@/components/features/protected/sidebar/SidebarHeader
 
 export default function Sidebar() {
   return (
-    <div className="flex flex-col items-start self-stretch shrink-0 w-[250px] select-none">
-      <SidebarHeader />
-      <SidebarContent />
+    <div className="w-[250px] h-full">
+      <div className="flex flex-col items-start self-stretch shrink-0 select-none fixed h-full">
+        <SidebarHeader />
+        <SidebarContent />
+      </div>
     </div>
   );
 }

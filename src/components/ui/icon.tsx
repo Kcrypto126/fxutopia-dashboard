@@ -3999,3 +3999,24 @@ export function IconChevronRight({ width, height, ...props }: IconProps) {
     </svg>
   );
 }
+
+export function IconAdd({ width, height, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={width}
+      height={height}
+      viewBox="0 0 20 21"
+      fill="none"
+      {...props}
+    >
+      <path
+        d="M10.0026 3.70825V17.0416M3.33594 10.3749H16.6693"
+        stroke="white"
+        strokeWidth="1.25"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
