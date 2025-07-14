@@ -12,8 +12,8 @@ export default function CurrencyToCountryFlagConverter({
 
   return (
     <div className="w-4 h-4 relative">
-      <Country1 className="w-3 h-3 absolute top-0 left-0 rounded-full" />
-      <Country2 className="w-3 h-3 absolute bottom-0 right-0 rounded-full" />
+      <Country2 className="w-3 h-3 absolute top-0 left-0 rounded-full" />
+      <Country1 className="w-3 h-3 absolute bottom-0 right-0 rounded-full" />
     </div>
   );
 }
