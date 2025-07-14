@@ -12,6 +12,25 @@ const nextConfig: NextConfig = {
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
     qualities: [100],
   },
+  webpack: (config, { dev, isServer }) => {
+    if (dev && !isServer) {
+      // Improve HMR configuration
+      config.watchOptions = {
+        poll: 1000,
+        aggregateTimeout: 300,
+        ignored: /node_modules/,
+      };
+
+      // Ensure proper HMR setup
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        "react-dom$": "react-dom/profiling",
+        "scheduler/tracing": "scheduler/tracing-profiling",
+      };
+    }
+
+    return config;
+  },
 };
 
 const withBundleAnalyzer = require("@next/bundle-analyzer")({

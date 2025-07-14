@@ -6,7 +6,7 @@ import HomeAIMessageBody from "@/components/features/protected/home/homeNewsAI/H
 export default function HomeAIMessage() {
   return (
     <div className="flex items-start gap-5 shrink-0 max-h-[262px] overflow-hidden">
-      <div className="flex flex-col items-start gap-5 flex-[1_0_0] overflow-hidden">
+      <div className="flex flex-col items-start gap-5 flex-[1_0_0]">
         <HomeAIMessageHead />
         <HomeAIMessageBody />
       </div>
