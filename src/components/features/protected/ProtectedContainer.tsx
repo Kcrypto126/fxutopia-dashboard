@@ -1,6 +1,7 @@
 import React from "react";
 
 import Navbar from "@/components/features/protected/navbar/Navbar";
+import { NavbarTitle } from "@/components/ui/typography";
 
 export default function ProtectedContainer({
   children,
@@ -8,9 +9,13 @@ export default function ProtectedContainer({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-start shrink-0 gap-5 self-stretch flex-[1_0_0] p-6 rounded-[20px] border border-white/4 bg-white/2 backdrop-blur-[7px] overflow-x-hidden">
-      <Navbar />
-      {children}
+    <div className="flex-[1_0_0] overflow-x-hidden">
+      <Navbar className="xl:hidden fixed top-0 right-0 left-0 p-5 border-b border-white/5 z-10 bg-white/4 backdrop-blur-[77px]" />
+      <div className="flex flex-col items-start shrink-0 gap-5 self-stretch flex-[1_0_0] p-6 rounded-[20px] border border-white/4 bg-white/2 backdrop-blur-[7px] xl:mt-0 mt-21">
+        <Navbar className="xl:flex hidden" />
+        <NavbarTitle className="flex-[1_0_0] xl:hidden">Today</NavbarTitle>
+        {children}
+      </div>
     </div>
   );
 }

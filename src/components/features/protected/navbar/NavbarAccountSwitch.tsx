@@ -5,11 +5,15 @@ import React, { useState } from "react";
 import NavbarSwitchToggleItem from "@/components/features/protected/navbar/NavbarSwitchToggleItem";
 import NavbarSwitchContainer from "@/components/features/protected/navbar/NavbarSwitchContainer";
 
-export default function NavbarAccountSwitch() {
+export default function NavbarAccountSwitch({
+  className,
+}: {
+  className?: string;
+}) {
   const [activeTab, setActiveTab] = useState("virtual-account");
 
   return (
-    <NavbarSwitchContainer>
+    <NavbarSwitchContainer className={className}>
       <NavbarSwitchToggleItem
         isActive={activeTab === "virtual-account"}
         onClick={() => setActiveTab("virtual-account")}
