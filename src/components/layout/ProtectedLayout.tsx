@@ -10,7 +10,7 @@ export default function ProtectedLayout({
 }) {
   return (
     <div className="flex items-start p-2.5 w-full min-h-screen rounded-[10px] bg-center bg-cover bg-no-repeat bg-background">
-      <Sidebar />
+      <Sidebar className="hidden xl:block" />
       <ProtectedContainer>{children}</ProtectedContainer>
     </div>
   );

@@ -20,7 +20,6 @@ export default function NavbarThemeSwitch() {
           height={20}
           color={activeTab === "light" ? "black" : "white"}
         />
-        Light
       </NavbarSwitchToggleItem>
       <NavbarSwitchToggleItem
         isActive={activeTab === "dark"}
@@ -31,7 +30,6 @@ export default function NavbarThemeSwitch() {
           height={20}
           color={activeTab === "dark" ? "black" : "white"}
         />
-        Dark
       </NavbarSwitchToggleItem>
     </NavbarSwitchContainer>
   );

@@ -6,7 +6,7 @@ import HomeNewsBody from "@/components/features/protected/home/homeNewsAI/HomeNe
 
 export default function HomeNews() {
   return (
-    <ProtectedCardContainer className="bg-card-main-gradient h-[471px]">
+    <ProtectedCardContainer className="bg-card-main-gradient h-[471px] overflow-x-hidden">
       <HomeNewsHead />
       <HomeNewsBody />
     </ProtectedCardContainer>
