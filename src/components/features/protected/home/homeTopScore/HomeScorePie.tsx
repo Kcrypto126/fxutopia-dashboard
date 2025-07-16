@@ -1,10 +1,18 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useMemo, useRef } from "react";
 import * as d3 from "d3";
 
 export default function HomeScorePie({ score }: { score: number }) {
   const svgRef = useRef<SVGSVGElement>(null);
+
+  const getColor = (score: number) => {
+    if (score < 30) return "var(--color-score30)";
+    if (score < 80) return "var(--color-score80)";
+    return "var(--color-green)";
+  };
+
+  const scoreColor = useMemo(() => getColor(score), [score]);
 
   useEffect(() => {
     if (!svgRef.current) return;
@@ -46,7 +54,7 @@ export default function HomeScorePie({ score }: { score: number }) {
       .append("path")
       .attr("d", arc)
       .attr("fill", (d, i) => {
-        return i === 0 ? "#FFB145" : "#FFFFFF0D";
+        return i === 0 ? scoreColor : "#FFFFFF0D";
       })
       // .attr("stroke", "#ffffff")
       // .attr("stroke-width", 2)
@@ -62,7 +70,7 @@ export default function HomeScorePie({ score }: { score: number }) {
       .attr("dy", "-0.5em")
       .attr("class", "score-text")
       .style("font-size", "43px")
-      .style("font-weight", "bold")
+      // .style("font-weight", "bold")
       .style("fill", "#FFFFFF")
       .text(`${score}%`)
       .style("opacity", 0)
@@ -88,7 +96,7 @@ export default function HomeScorePie({ score }: { score: number }) {
   }, [score]);
 
   return (
-    <div className="flex flex-col items-center justify-center p-4">
+    <div className="flex flex-col items-center justify-center">
       <svg ref={svgRef} className="drop-shadow-sm"></svg>
     </div>
   );
