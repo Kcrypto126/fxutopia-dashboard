@@ -14,7 +14,7 @@ import {
 
 export default function NavbarActions() {
   return (
-    <div className="flex items-center gap-1">
+    <div className="hidden sm:flex items-center gap-1">
       <Button variant="ghost">
         <IconSearch width={20} height={20} />
       </Button>

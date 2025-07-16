@@ -16,7 +16,7 @@ export default function NavbarProfile() {
     <div className="flex items-center gap-1.5 p-1 rounded-[10px]">
       <Button
         variant="ghost"
-        className="!text-black bg-white font-[700] hover:bg-white/80 py-2"
+        className="!text-black bg-white font-[700] hover:bg-white/80 py-2 md:flex hidden"
       >
         Upgrade
         <IconArrowUp width={20} height={20} color="black" />
@@ -38,7 +38,26 @@ export default function NavbarProfile() {
           </div>
         </DropdownMenuTrigger>
         <DropdownMenuContent>
-          <DropdownMenuItem>Demo Account</DropdownMenuItem>
+          <DropdownMenuItem className="lg:hidden block">
+            Demo Account
+          </DropdownMenuItem>
+          <DropdownMenuItem className="md:hidden block">
+            <div className="flex justify-between items-center self-stretch">
+              Upgrade
+              <IconArrowUp width={20} height={20} color="black" />
+            </div>
+          </DropdownMenuItem>
+          <DropdownMenuItem className="sm:hidden block">Theme</DropdownMenuItem>
+          <DropdownMenuItem className="sm:hidden block">
+            Search
+          </DropdownMenuItem>
+          <DropdownMenuItem className="sm:hidden block">
+            Notifications
+          </DropdownMenuItem>
+          <DropdownMenuItem className="sm:hidden block">
+            Language
+          </DropdownMenuItem>
+          <DropdownMenuItem>Profile</DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
     </div>
