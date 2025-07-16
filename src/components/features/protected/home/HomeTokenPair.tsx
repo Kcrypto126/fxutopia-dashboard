@@ -24,16 +24,16 @@ export default function HomeTokenPair({
         <Icon
           width={38}
           height={38}
-          className="w-[22px] sm:w-[38px] h-[22px] sm:h-[38px]"
+          className="w-[26px] sm:w-[38px] h-[26px] sm:h-[38px]"
         />
       ) : (
-        <div className="w-[22px] sm:w-[38px] h-[22px] sm:h-[38px] bg-gray-500/20 rounded-full" />
+        <div className="w-[26px] sm:w-[38px] h-[26px] sm:h-[38px] bg-gray-500/20 rounded-full" />
       )}
       <div className="flex flex-col justify-center items-start gap-0.5">
-        <Text20 className="text-[12px] sm:text-[20px] tracking-[-0.4px]">
+        <Text20>
           {token}
         </Text20>
-        <Description16 className="text-[10px] sm:text-[16px] tracking-[-0.32px]">
+        <Description16>
           {pair}
         </Description16>
       </div>

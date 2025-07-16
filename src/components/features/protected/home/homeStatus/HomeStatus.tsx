@@ -5,7 +5,7 @@ import HomeTrades from "@/components/features/protected/home/homeStatus/HomeTrad
 
 export default function HomeStatus() {
   return (
-    <div className="flex items-start gap-5 self-stretch">
+    <div className="flex flex-col db:flex-row items-start gap-5 self-stretch">
       <HomePortfolio />
       <HomeTrades />
     </div>

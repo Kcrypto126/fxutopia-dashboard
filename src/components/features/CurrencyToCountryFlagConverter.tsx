@@ -11,7 +11,7 @@ export default function CurrencyToCountryFlagConverter({
   const Country2 = AllCountry[countries[1] as keyof typeof AllCountry];
 
   return (
-    <div className="w-4 h-4 relative">
+    <div className="w-4 h-4 relative shrink-0">
       <Country2 className="w-3 h-3 absolute top-0 left-0 rounded-full" />
       <Country1 className="w-3 h-3 absolute bottom-0 right-0 rounded-full" />
     </div>

@@ -9,7 +9,7 @@ import { Separator } from "@/components/ui/separator";
 
 export default function HomeScore() {
   return (
-    <ProtectedCardContainer className="bg-card-main-gradient max-w-[397px] h-[471px] flex flex-col items-center">
+    <ProtectedCardContainer className="bg-card-main-gradient db:max-w-[397px] h-[471px] flex flex-col items-center">
       <div className="flex flex-col self-stretch gap-2">
         <Text18>Consistency Score</Text18>
       </div>
