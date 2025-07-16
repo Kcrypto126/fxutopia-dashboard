@@ -14,7 +14,7 @@ export default function Navbar({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "flex flex-end items-center gap-2 self-stretch select-none",
+        "flex flex-end items-center gap-2 self-stretch flex-[1_0_0] select-none",
         className
       )}
     >
@@ -27,10 +27,16 @@ export default function Navbar({ className }: { className?: string }) {
       <NavbarTitle className="xl:flex-[1_0_0] hidden xl:block ">
         Today
       </NavbarTitle>
-      <NavbarAccountSwitch className="" />
-      <Separator orientation="vertical" className="opacity-10" />
+      <NavbarAccountSwitch className="lg:flex hidden" />
+      <Separator
+        orientation="vertical"
+        className="opacity-10 lg:block hidden"
+      />
       <NavbarActions />
-      <Separator orientation="vertical" className="opacity-10" />
+      <Separator
+        orientation="vertical"
+        className="opacity-10 sm:block hidden"
+      />
       <NavbarProfile />
     </div>
   );

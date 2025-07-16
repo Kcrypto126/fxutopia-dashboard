@@ -8,7 +8,11 @@ export default function NavbarSheet() {
   return (
     <Sheet>
       <SheetTrigger asChild>
-        <IconAlignLeft width={28} height={28} className="" />
+        <IconAlignLeft
+          width={28}
+          height={28}
+          className="shrink-0 xl:hidden block"
+        />
       </SheetTrigger>
       <SheetContent side="left">
         <Sidebar />
