@@ -13,7 +13,7 @@ export default function HomeScore() {
       <div className="flex flex-col self-stretch gap-2">
         <Text18>Consistency Score</Text18>
       </div>
-      <HomeScorePie score={99} />
+      <HomeScorePie score={66} />
       <HomeScoreColor />
       <Separator className="w-full bg-white/5" />
       <div className="flex flex-col items-start self-stretch overflow-y-scroll scrollbar-hide">
