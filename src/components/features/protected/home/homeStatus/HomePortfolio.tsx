@@ -8,24 +8,25 @@ import { IconAIMagic } from "@/components/ui/icon";
 
 export default function HomePortfolio() {
   return (
-    <ProtectedCardContainer className="w-full max-w-[397px] bg-card-dark-gradient shadow-subtle">
+    <ProtectedCardContainer className="w-full db:max-w-[397px] bg-card-dark-gradient shadow-subtle">
       <div className="flex justify-between items-start self-stretch">
         <HomeTotalPortfolio />
         <Button
           variant="fancy"
-          className="bg-popular-gradient border-transparent shadow-none hover:opacity-80 hover:bg-popular-gradient"
+          className="bg-popular-gradient border-transparent shadow-none hover:opacity-80 hover:bg-popular-gradient sm:flex hidden"
         >
           <IconAIMagic />
           Start AI Trading
         </Button>
       </div>
-      <Image
-        src="/images/portfolio.png"
-        alt="portfolio"
-        width={397}
-        height={160}
-        className="w-full h-full object-cover select-none"
-      />
+      <div className="relative w-full h-full">
+        <Image
+          src="/images/portfolio.png"
+          alt="portfolio"
+          fill
+          className="object-contain"
+        />
+      </div>
     </ProtectedCardContainer>
   );
 }

@@ -6,7 +6,7 @@ import HomeAIChat from "@/components/features/protected/home/homeNewsAI/HomeAICh
 
 export default function HomeAI() {
   return (
-    <ProtectedCardContainer className="max-w-[397px] h-[471px] p-5 flex flex-col justify-between items-center bg-card-dashboard-main-gradient">
+    <ProtectedCardContainer className="db:max-w-[397px] h-[471px] p-5 flex flex-col justify-between items-center bg-card-dashboard-main-gradient">
       <HomeAIMessage />
       <HomeAIChat />
     </ProtectedCardContainer>

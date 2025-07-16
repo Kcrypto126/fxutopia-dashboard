@@ -5,7 +5,7 @@ import { Separator } from "@/components/ui/separator";
 
 export default function HomeNewsBody() {
   return (
-    <div className="flex flex-col items-start self-stretch py-2.5 gap-5 overflow-y-scroll homeNewsScrollbar">
+    <div className="flex flex-col items-start self-stretch py-2.5 gap-5 overflow-y-scroll homeNewsScrollbar overflow-x-hidden">
       <HomeNewsBodyItem
         currency="AUD/USD"
         time={5}
