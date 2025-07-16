@@ -1,6 +1,7 @@
 import React from "react";
 
 import ProtectedCardContainer from "@/components/features/protected/ProtectedCardContainer";
+import HomeScorePie from "@/components/features/protected/home/homeTopScore/HomeScorePie";
 import { Text18 } from "@/components/ui/typography";
 
 export default function HomeScore() {
@@ -9,6 +10,7 @@ export default function HomeScore() {
       <div className="flex flex-col self-stretch gap-2">
         <Text18>Consistency Score</Text18>
       </div>
+      <HomeScorePie score={77} />
     </ProtectedCardContainer>
   );
 }

@@ -1,0 +1,95 @@
+"use client";
+
+import React, { useEffect, useRef } from "react";
+import * as d3 from "d3";
+
+export default function HomeScorePie({ score }: { score: number }) {
+  const svgRef = useRef<SVGSVGElement>(null);
+
+  useEffect(() => {
+    if (!svgRef.current) return;
+
+    const svg = d3.select(svgRef.current);
+    svg.selectAll("*").remove(); // Clear previous renders
+
+    const width = 350;
+    const height = 180;
+    const radius = Math.min(width, height * 2) / 2;
+
+    const pieContainer = svg
+      .attr("width", width)
+      .attr("height", height)
+      .append("g")
+      .attr("transform", `translate(${width / 2}, ${height - 20})`);
+
+    const pie = d3
+      .pie<number>()
+      .startAngle(-Math.PI / 2)
+      .endAngle(Math.PI / 2)
+      .sort(null);
+
+    const arc = d3
+      .arc<d3.PieArcDatum<number>>()
+      .innerRadius(radius * 0.6)
+      .outerRadius(radius * 0.9);
+
+    const data = [score, 100 - score];
+
+    const arcs = pieContainer
+      .selectAll(".arc")
+      .data(pie(data))
+      .enter()
+      .append("g")
+      .attr("class", "arc");
+
+    arcs
+      .append("path")
+      .attr("d", arc)
+      .attr("fill", (d, i) => {
+        return i === 0 ? "#FFB145" : "#FFFFFF0D";
+      })
+      // .attr("stroke", "#ffffff")
+      // .attr("stroke-width", 2)
+      .style("opacity", 0)
+      .transition()
+      .duration(1000)
+      .style("opacity", 1);
+
+    // Add score text in the center
+    pieContainer
+      .append("text")
+      .attr("text-anchor", "middle")
+      .attr("dy", "-0.5em")
+      .attr("class", "score-text")
+      .style("font-size", "43px")
+      .style("font-weight", "bold")
+      .style("fill", "#FFFFFF")
+      .text(`${score}%`)
+      .style("opacity", 0)
+      .transition()
+      .duration(1000)
+      .delay(500)
+      .style("opacity", 1);
+
+    // Add label below the score
+    pieContainer
+      .append("text")
+      .attr("text-anchor", "middle")
+      .attr("dy", "0.2em")
+      .attr("class", "score-label")
+      .style("font-size", "20px")
+      .style("fill", "#FFFFFF66")
+      .text("Average")
+      .style("opacity", 0)
+      .transition()
+      .duration(1000)
+      .delay(750)
+      .style("opacity", 1);
+  }, [score]);
+
+  return (
+    <div className="flex flex-col items-center justify-center p-4">
+      <svg ref={svgRef} className="drop-shadow-sm"></svg>
+    </div>
+  );
+}

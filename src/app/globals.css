@@ -415,6 +415,9 @@ body {
 }
 
 @layer components {
+  .score-text {
+    font-family: var(--font-regular), sans-serif;
+  }
   .bg-popover-gradient {
     background: var(--popover-gradient);
   }

@@ -12,7 +12,7 @@ export default function ProtectedCardContainer({
   return (
     <div
       className={cn(
-        "flex flex-col items-center gap-5 p-5 flex-[1_0_0] rounded-[16px] border border-white/5",
+        "flex flex-col items-center gap-5 p-5 flex-[1_0_0] rounded-[16px] border border-white/5 overflow-hidden",
         className
       )}
     >
