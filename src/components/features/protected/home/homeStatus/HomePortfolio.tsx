@@ -1,8 +1,8 @@
 import React from "react";
-import Image from "next/image";
 
 import ProtectedCardContainer from "@/components/features/protected/ProtectedCardContainer";
 import HomeTotalPortfolio from "@/components/features/protected/home/homeStatus/HomeTotalPortfolio";
+import HomePortfolioChart from "@/components/features/protected/home/homeStatus/HomePortfolioChart";
 import { Button } from "@/components/ui/button";
 import { IconAIMagic } from "@/components/ui/icon";
 
@@ -20,12 +20,7 @@ export default function HomePortfolio() {
         </Button>
       </div>
       <div className="relative w-full h-full">
-        <Image
-          src="/images/portfolio.png"
-          alt="portfolio"
-          fill
-          className="object-contain"
-        />
+        <HomePortfolioChart />
       </div>
     </ProtectedCardContainer>
   );
