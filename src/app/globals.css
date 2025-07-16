@@ -49,6 +49,8 @@
   --color-button-gradient: var(--button-gradient);
   --color-green: var(--green);
   --color-blue: var(--blue);
+  --color-score30: var(--score30);
+  --color-score80: var(--score80);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -95,6 +97,8 @@ body {
   --sidebar-ring: oklch(0.708 0 0);
   --green: #3edc81;
   --blue: #0276db;
+  --score30: #e13e3e;
+  --score80: #ffb145;
   --popover-gradient: linear-gradient(
       180deg,
       rgba(255, 255, 255, 0.02) 0%,
@@ -296,6 +300,8 @@ body {
   --sidebar-ring: oklch(0.556 0 0);
   --green: #3edc81;
   --blue: #0276db;
+  --score30: #e13e3e;
+  --score80: #ffb145;
   --popover-gradient: linear-gradient(
       180deg,
       rgba(255, 255, 255, 0.02) 0%,
@@ -415,6 +421,9 @@ body {
 }
 
 @layer components {
+  .score-text {
+    font-family: var(--font-regular), sans-serif;
+  }
   .bg-popover-gradient {
     background: var(--popover-gradient);
   }
