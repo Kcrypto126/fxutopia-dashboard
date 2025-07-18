@@ -1,7 +1,7 @@
 import React from "react";
 
 import ProtectedContentContainer from "@/components/features/protected/ProtectedContentContainer";
-import DashboardStatus from "@/components/features/protected/dashboard/dashboardStatus/DashboardStatus";
+import DashboardStatus from "@/components/features/protected/dashboard/status/DashboardStatus";
 
 export default function Dashboard() {
   return (
