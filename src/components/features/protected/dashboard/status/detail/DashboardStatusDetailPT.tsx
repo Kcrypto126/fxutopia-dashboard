@@ -14,8 +14,6 @@ import {
   IconScale,
   IconDoc,
   IconFingerPrint,
-  IconLock,
-  IconTradeUp,
   IconRobot,
   IconAIPattern,
   IconBox,

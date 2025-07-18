@@ -12,7 +12,7 @@ export default function DashboardStatusDetailSubcardContainer({
   return (
     <div
       className={cn(
-        "flex flex-col items-start gap-1.5 flex-[1_0_0] py-3.5 px-3 rounded-[10px] border border-white/6 bg-black/4",
+        "flex flex-col items-start gap-1.5 self-stretch flex-[1_0_0] py-3.5 px-3 rounded-[10px] border border-white/6 bg-black/4",
         className
       )}
     >

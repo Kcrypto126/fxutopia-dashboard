@@ -12,7 +12,7 @@ export default function DashboardStatusDetailUpgrade({
   profitability: string;
 }) {
   return (
-    <DashboardStatusDetailSubcardContainer className="gap-2.5">
+    <DashboardStatusDetailSubcardContainer className="gap-2.5 justify-between bg-white/3">
       <div className="flex flex-col items-start gap-2.5 self-stretch">
         <div className="flex items-center gap-[3px] self-stretch">
           <IconLock width={14} height={14} />
