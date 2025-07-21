@@ -1,4 +1,18 @@
 import { PlanType } from "@/types/common";
+import {
+  IconAddOns,
+  IconAIBrain,
+  IconCardPT,
+  IconEye,
+  IconFibo,
+  IconLineChart,
+  IconScale,
+  IconDoc,
+  IconFingerPrint,
+  IconRobot,
+  IconAIPattern,
+  IconBox,
+} from "@/components/ui/icon";
 
 // API endpoints
 export const API_BASE_URL =
@@ -211,3 +225,64 @@ export const LEGAL_LINKS = [
 ];
 
 export const CONTACT_INFO = [{ link: "/", text: "support@fxee.ai" }];
+
+export const addOnsData = [
+  {
+    icon: <IconAIBrain width={20} height={20} />,
+    title: "AI Analysis",
+    isVip: false,
+  },
+  {
+    icon: <IconLineChart width={20} height={20} />,
+    title: "Technical",
+    isVip: false,
+  },
+  {
+    icon: <IconFibo width={20} height={20} />,
+    title: "Fibonacci",
+    isVip: false,
+  },
+  {
+    icon: <IconScale width={20} height={20} />,
+    title: "Risk Calc",
+    isVip: false,
+  },
+  {
+    icon: <IconEye width={20} height={20} />,
+    title: "Smart Alerts",
+    isVip: true,
+  },
+  {
+    icon: <IconEye width={20} height={20} />,
+    title: "Psychology",
+    isVip: true,
+  },
+  {
+    icon: <IconDoc width={20} height={20} />,
+    title: "News Impact",
+    isVip: true,
+  },
+  {
+    icon: <IconFingerPrint width={20} height={20} />,
+    title: "Pattern Scanner",
+    isVip: true,
+  },
+];
+
+export const proToolsData = [
+  {
+    icon: <IconRobot width={20} height={20} />,
+    title: "Neural Trader",
+    isPro: true,
+  },
+  {
+    icon: <IconAIPattern width={20} height={20} />,
+    title: "Pattern AI",
+    isPro: true,
+  },
+  {
+    icon: <IconBox width={20} height={20} />,
+    title: "Market Mind",
+    isPro: true,
+  },
+];

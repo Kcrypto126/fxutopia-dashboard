@@ -28,7 +28,7 @@ function TradingViewWidget() {
           "symbol": "BITSTAMP:BTCUSD",
           "theme": "dark",
           "timezone": "Etc/UTC",
-          "backgroundColor": "linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.01) 100%)",
+          "backgroundColor": "rgba(255, 255, 255, 0.02)",
           "gridColor": "rgba(242, 242, 242, 0.06)",
           "watchlist": [],
           "withdateranges": false,
