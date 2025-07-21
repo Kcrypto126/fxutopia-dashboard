@@ -8,7 +8,7 @@ import DashboardWidget from "@/components/features/protected/dashboard/widget/Da
 export default function Dashboard() {
   return (
     <ProtectedContentContainer className="sm:gap-10">
-      <DashboardWidget />
+      <DashboardWidget currency="BTC/ETH" />
       <DashboardStatus />
       <DashboardACP />
     </ProtectedContentContainer>

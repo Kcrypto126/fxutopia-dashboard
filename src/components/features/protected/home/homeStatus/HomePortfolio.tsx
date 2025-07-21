@@ -11,10 +11,7 @@ export default function HomePortfolio() {
     <ProtectedCardContainer className="w-full db:max-w-[397px] bg-card-dark-gradient shadow-subtle">
       <div className="flex justify-between items-start self-stretch">
         <HomeTotalPortfolio />
-        <Button
-          variant="fancy"
-          className="bg-popular-gradient border-transparent shadow-none hover:opacity-80 hover:bg-popular-gradient sm:flex hidden"
-        >
+        <Button variant="popular" className="sm:flex hidden">
           <IconAIMagic />
           Start AI Trading
         </Button>

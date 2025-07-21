@@ -9,7 +9,7 @@ export default function CurrencyToCryptoPairConverter({
   currency: string;
   size?: number;
 }) {
-  const subSize = (size * 3) / 4;
+  const subSize = (size * 6.5) / 10;
   const tokens = currency.split("/").map((c) => c.toLowerCase());
 
   if (tokens[1] === "usd") {

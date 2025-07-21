@@ -18,6 +18,8 @@ const buttonVariants = cva(
         green: "bg-green-linear border-none",
         grey: "bg-button-grey-gradient border-none",
         white: "bg-white text-[#111] border border-white/30 hover:bg-white/80",
+        popular:
+          "bg-popular-gradient border-transparent border-none shadow-none hover:bg-picton-blue-80",
       },
       size: {
         default: "p-2.5",
