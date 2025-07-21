@@ -1,11 +1,8 @@
-import Image from "next/image";
-
 import DashboardHeadBadge from "@/components/features/protected/dashboard/DashboardHeadBadge";
 import DashboardAPLSlider from "@/components/features/protected/dashboard/ACP/DashboardAPLSlider";
+import DashboardAPLChart from "@/components/features/protected/dashboard/ACP/DashboardAPLChart";
 import { IconPowerService } from "@/components/ui/icon";
 import { Text16 } from "@/components/ui/typography";
-
-import WinRateImage from "@/public/images/win-rate.png";
 
 export default function DashboardAPL() {
   return (
@@ -19,8 +16,8 @@ export default function DashboardAPL() {
         </div>
         <DashboardAPLSlider />
       </div>
-      <div className="relative self-stretch flex-[1_0_0] min-h-[56px] w-full">
-        <Image src={WinRateImage} alt="win-rate" fill />
+      <div className="self-stretch flex-[1_0_0] min-h-[56px] w-full">
+        <DashboardAPLChart />
       </div>
     </div>
   );

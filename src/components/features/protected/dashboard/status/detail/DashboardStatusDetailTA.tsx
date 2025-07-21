@@ -1,9 +1,9 @@
 import React from "react";
-import Image from "next/image";
 
 import DashboardStatusDetailCardContainer from "./DashboardStatusDetailCardContainer";
 import DashboardStatusDetailCardHead from "./DashboardStatusDetailCardHead";
 import DashboardStatusDetailSubcardContainer from "./DashboardStatusDetailSubcardContainer";
+import DashboardAPLChart from "@/components/features/protected/dashboard/ACP/DashboardAPLChart";
 import {
   IconAnalysisUsage,
   IconPerformanceMetrics,
@@ -21,7 +21,6 @@ import {
   Text22,
 } from "@/components/ui/typography";
 
-import WinRateImage from "@/public/images/win-rate.png";
 import { Progress } from "@/components/ui/progress";
 
 export default function DashboardStatusDetailTA() {
@@ -93,7 +92,7 @@ export default function DashboardStatusDetailTA() {
             </Text14>
           </div>
           <div className="relative w-full h-full">
-            <Image src={WinRateImage} alt="win-rate" fill className="" />
+            <DashboardAPLChart />
           </div>
         </DashboardStatusDetailSubcardContainer>
       </div>
