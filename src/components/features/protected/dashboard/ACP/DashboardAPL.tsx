@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 import DashboardHeadBadge from "@/components/features/protected/dashboard/DashboardHeadBadge";
+import DashboardAPLSlider from "@/components/features/protected/dashboard/ACP/DashboardAPLSlider";
 import { IconPowerService } from "@/components/ui/icon";
-import { Text12, Text16 } from "@/components/ui/typography";
-import { Slider } from "@/components/ui/slider";
+import { Text16 } from "@/components/ui/typography";
 
 import WinRateImage from "@/public/images/win-rate.png";
 
@@ -17,10 +17,7 @@ export default function DashboardAPL() {
           </DashboardHeadBadge>
           <Text16>AI Power Level</Text16>
         </div>
-        <div className="flex items-center gap-2.5 self-stretch">
-          <Slider defaultValue={[33]} max={100} step={1} />
-          <Text12>60%</Text12>
-        </div>
+        <DashboardAPLSlider />
       </div>
       <div className="absolute right-0 top-0 w-[400px] h-full">
         <Image src={WinRateImage} alt="win-rate" fill />
