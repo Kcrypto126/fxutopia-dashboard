@@ -11,7 +11,7 @@ export default function HomeAIMessageHead() {
     <div className="flex justify-between items-start self-stretch">
       <div className="flex items-center gap-1">
         <HomeUptrendImage />
-        <div className="flex flex-col items-start gap-0.5 sm:w-[162px]">
+        <div className="flex flex-col items-start gap-0.5">
           <Text18>
             FXEE <span className="text-green">AI</span>
           </Text18>
