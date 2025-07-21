@@ -7,7 +7,7 @@ import DashboardStatusCardMV from "@/components/features/protected/dashboard/sta
 
 export default function DashboardStatusCards() {
   return (
-    <div className="flex items-center gap-3.5 self-stretch">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 self-stretch">
       <DashboardStatusCardTE />
       <DashboardStatusCardPT />
       <DashboardStatusCardWP />

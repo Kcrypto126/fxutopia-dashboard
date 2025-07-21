@@ -21,7 +21,7 @@ export default function DashboardWidget({ currency }: { currency: string }) {
     <div className="flex items-start gap-5 self-stretch">
       <div className="flex flex-col items-start flex-[1_0_0] self-stretch">
         <div className="flex justify-between items-center self-stretch">
-          <div className="flex flex-col justify-center items-start py-3 px-4 gap-5 w-[220px] rounded-t-[16px] border-t border-r border-l border-white/5 bg-popover-gradient">
+          <div className="flex flex-col justify-center items-start py-3 px-4 gap-5 w-[160px] sm:w-[220px] rounded-t-[16px] border-t border-r border-l border-white/5 bg-popover-gradient">
             <div className="flex items-center gap-2.5">
               <CurrencyToCryptoPairConverter currency={currency} size={38} />
               <div className="flex flex-col justify-center items-start">
