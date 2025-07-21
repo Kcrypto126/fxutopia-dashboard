@@ -16,7 +16,9 @@ export default function HomeNewsSwitch() {
         isActive={activeTab === "top"}
         onClick={() => setActiveTab("top")}
       >
-        <Text14 className={cn(activeTab === "top" && "text-[#111]")}>Top</Text14>
+        <Text14 className={cn(activeTab === "top" && "text-[#111]")}>
+          Top
+        </Text14>
       </NavbarSwitchToggleItem>
       <NavbarSwitchToggleItem
         isActive={activeTab === "latest"}

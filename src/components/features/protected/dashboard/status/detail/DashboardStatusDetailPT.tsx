@@ -4,84 +4,10 @@ import DashboardStatusDetailCardContainer from "./DashboardStatusDetailCardConta
 import DashboardStatusDetailCardHead from "./DashboardStatusDetailCardHead";
 import DashboardStatusDetailBadge from "./DashboardStatusDetailBadge";
 import DashboardStatusDetailSubcardContainer from "./DashboardStatusDetailSubcardContainer";
-import {
-  IconAddOns,
-  IconAIBrain,
-  IconCardPT,
-  IconEye,
-  IconFibo,
-  IconLineChart,
-  IconScale,
-  IconDoc,
-  IconFingerPrint,
-  IconRobot,
-  IconAIPattern,
-  IconBox,
-} from "@/components/ui/icon";
-import { Text10, Text12, Text14, Text16 } from "@/components/ui/typography";
 import DashboardStatusDetailUpgrade from "./DashboardStatusDetailUpgrade";
-
-// Add-ons data array
-const addOnsData = [
-  {
-    icon: <IconAIBrain width={20} height={20} />,
-    title: "AI Analysis",
-    isVip: false,
-  },
-  {
-    icon: <IconLineChart width={20} height={20} />,
-    title: "Technical",
-    isVip: false,
-  },
-  {
-    icon: <IconFibo width={20} height={20} />,
-    title: "Fibonacci",
-    isVip: false,
-  },
-  {
-    icon: <IconScale width={20} height={20} />,
-    title: "Risk Calc",
-    isVip: false,
-  },
-  {
-    icon: <IconEye width={20} height={20} />,
-    title: "Smart Alerts",
-    isVip: true,
-  },
-  {
-    icon: <IconEye width={20} height={20} />,
-    title: "Psychology",
-    isVip: true,
-  },
-  {
-    icon: <IconDoc width={20} height={20} />,
-    title: "News Impact",
-    isVip: true,
-  },
-  {
-    icon: <IconFingerPrint width={20} height={20} />,
-    title: "Pattern Scanner",
-    isVip: true,
-  },
-];
-
-const proToolsData = [
-  {
-    icon: <IconRobot width={20} height={20} />,
-    title: "Neural Trader",
-    isPro: true,
-  },
-  {
-    icon: <IconAIPattern width={20} height={20} />,
-    title: "Pattern AI",
-    isPro: true,
-  },
-  {
-    icon: <IconBox width={20} height={20} />,
-    title: "Market Mind",
-    isPro: true,
-  },
-];
+import { IconAddOns, IconCardPT } from "@/components/ui/icon";
+import { Text12, Text14, Text16 } from "@/components/ui/typography";
+import { addOnsData, proToolsData } from "@/lib/constants";
 
 export default function DashboardStatusDetailPT() {
   return (

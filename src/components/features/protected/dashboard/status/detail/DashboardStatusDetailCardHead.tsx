@@ -1,5 +1,6 @@
 import React from "react";
 
+import DashboardHeadBadge from "@/components/features/protected/dashboard/DashboardHeadBadge";
 import { Text16 } from "@/components/ui/typography";
 
 export default function DashboardStatusDetailCardHead({
@@ -11,9 +12,7 @@ export default function DashboardStatusDetailCardHead({
 }) {
   return (
     <div className="flex items-center gap-2 self-stretch">
-      <div className="flex items-center justify-center p-[7px] rounded-[7px] bg-button-grey-gradient">
-        {icon}
-      </div>
+      <DashboardHeadBadge>{icon}</DashboardHeadBadge>
       <Text16>{title}</Text16>
     </div>
   );
