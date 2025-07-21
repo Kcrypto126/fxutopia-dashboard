@@ -9,7 +9,7 @@ export default function DashboardACP() {
       <DashboardACPHead />
       <DashboardAPL />
       <DashboardActiveAddons />
-      <div className="flex items-center gap-1 self-stretch">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1 self-stretch">
         <DashboardACPDetail
           title="Processing Power"
           value="12.4 TFLOPS"

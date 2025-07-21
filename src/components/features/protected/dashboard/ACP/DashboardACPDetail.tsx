@@ -13,7 +13,7 @@ export default function DashboardACPDetail({
   isGreen?: boolean;
 }) {
   return (
-    <div className="flex items-center justify-center p-2.5 gap-2 flex-[1_0_0] rounded-[10px] border border-white/2 bg-dark-gradient">
+    <div className="flex items-center justify-center p-2.5 gap-2 self-stretch flex-[1_0_0] rounded-[10px] border border-white/2 bg-dark-gradient">
       <div className="flex flex-col items-start gap-1.5 flex-[1_0_0]">
         <Text12>{title}</Text12>
         <div className="flex items-center gap-2.5 self-stretch">
