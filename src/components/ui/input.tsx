@@ -29,7 +29,7 @@ function Input({
     return (
       <div
         className={cn(
-          "border-white/30 h-10 flex items-center justify-between gap-2 self-stretch rounded-md border bg-dark-gradient px-[10px] pl-3 pr-[10px] shadow-subtle transition-[color,box-shadow]",
+          "border-white/30 flex items-center justify-between gap-2 self-stretch rounded-md border bg-dark-gradient px-[10px] pl-3 pr-[10px] shadow-subtle transition-[color,box-shadow]",
           "focus-within:border-ring focus-within:ring-ring/50 focus-within:ring-[2px]",
           "has-[input:invalid]:ring-destructive/20 dark:has-[input:invalid]:ring-destructive/40 has-[input:invalid]:border-destructive",
           className
@@ -65,7 +65,7 @@ function Input({
       data-slot="input"
       className={cn(
         baseInputStyles,
-        "border-white/30 h-10 flex items-center rounded-md border bg-dark-gradient px-[10px] pl-3 pr-[10px] shadow-subtle transition-[color,box-shadow]",
+        "border-white/30 flex items-center rounded-md border bg-dark-gradient px-[10px] pl-3 pr-[10px] shadow-subtle transition-[color,box-shadow]",
         "focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[2px]",
         "invalid:ring-destructive/20 dark:invalid:ring-destructive/40 invalid:border-destructive",
         className

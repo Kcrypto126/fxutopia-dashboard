@@ -3,10 +3,18 @@ import React from "react";
 import AIEngineStatusTGSHead from "./AIEngineStatusTGSHead";
 import AIEngineStatusTGSSlider from "./AIEngineStatusTGSSlider";
 import AIEngineStatusTGSDetail from "./AIEngineStatusTGSDetail";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { IconCustomGoal, IconBestTrade } from "@/components/ui/icon";
 import AIEngineStatusTGSCheck from "./AIEngineStatusTGSCheck";
+import AIEngineStatusTGSPairSelect from "./AIEngineStatusTGSPairSelect";
+import AIEngineStatusTGSTimeframeSelect from "./AIEngineStatusTGSTimeframeSelect";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import {
+  IconCustomGoal,
+  IconBestTrade,
+  IconSend,
+  IconMic,
+} from "@/components/ui/icon";
 import { Text14 } from "@/components/ui/typography";
+import { Input } from "@/components/ui/input";
 
 export default function AIEngineStatusTGS() {
   return (
@@ -78,9 +86,23 @@ export default function AIEngineStatusTGS() {
           <div className="flex items-start gap-4 self-stretch">
             <div className="flex flex-col justify-center items-start gap-2 flex-[1_0_0]">
               <Text14 className="self-stretch">Select Trading Pair</Text14>
-              
+              <AIEngineStatusTGSPairSelect />
+            </div>
+            <div className="flex flex-col justify-center items-start gap-2 flex-[1_0_0]">
+              <Text14 className="self-stretch">Select Timeframe</Text14>
+              <AIEngineStatusTGSTimeframeSelect />
             </div>
           </div>
+          <Input
+            placeholder="Enter your custom goal"
+            className="w-full !p-4 gap-3 border-none"
+            backIcon={
+              <div className="flex items-center gap-3">
+                <IconMic width={20} height={20} />
+                <IconSend width={20} height={20} opacity={1} />
+              </div>
+            }
+          />
         </TabsContent>
       </Tabs>
     </div>
