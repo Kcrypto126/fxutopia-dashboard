@@ -10,13 +10,13 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const satoshiRegular = localFont({
-  src: "./fonts/Satoshi-Regular.woff2",
+  src: "./fonts/Satoshi-Variable.woff2",
   variable: "--font-satoshi-regular",
   display: "swap",
 });
 
 const satoshiBold = localFont({
-  src: "./fonts/Satoshi-Bold.woff2",
+  src: "./fonts/Satoshi-Variable.woff2",
   variable: "--font-satoshi-bold",
   display: "swap",
 });
