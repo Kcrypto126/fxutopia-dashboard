@@ -35,7 +35,7 @@ export default function AIEngineStatusTGS() {
           <div>Custom Goal</div>
         </TabsContent>
         <TabsContent value="best_trade" className="flex flex-col gap-4">
-          <div className="flex items-center gap-4 self-stretch">
+          <div className="flex flex-col sm:flex-row items-center gap-4 self-stretch">
             <AIEngineStatusTGSSlider title="Profit Target" value={5000} />
             <AIEngineStatusTGSSlider
               title="Maximum Risk"
@@ -83,12 +83,12 @@ export default function AIEngineStatusTGS() {
               ]}
             />
           </div>
-          <div className="flex items-start gap-4 self-stretch">
-            <div className="flex flex-col justify-center items-start gap-2 flex-[1_0_0]">
+          <div className="flex flex-col sm:flex-row items-start gap-4 self-stretch">
+            <div className="flex flex-col justify-center items-start gap-2 self-stretch flex-[1_0_0]">
               <Text14 className="self-stretch">Select Trading Pair</Text14>
               <AIEngineStatusTGSPairSelect />
             </div>
-            <div className="flex flex-col justify-center items-start gap-2 flex-[1_0_0]">
+            <div className="flex flex-col justify-center items-start gap-2 self-stretch flex-[1_0_0]">
               <Text14 className="self-stretch">Select Timeframe</Text14>
               <AIEngineStatusTGSTimeframeSelect />
             </div>
