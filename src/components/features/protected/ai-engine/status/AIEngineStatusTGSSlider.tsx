@@ -31,6 +31,7 @@ export default function AIEngineStatusTGSSlider({
         <Slider
           value={[sliderValue]}
           onValueChange={(value) => setSliderValue(value[0])}
+          borderColor={color === "danger" ? "border-danger" : "border-green"}
         />
         <Text12
           className={cn(
