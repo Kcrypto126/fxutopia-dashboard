@@ -1,12 +1,12 @@
 import React from "react";
 
 import AIEngineStatusTGSHead from "./AIEngineStatusTGSHead";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { IconCustomGoal, IconBestTrade } from "@/components/ui/icon";
-import { Text12, Text14, Text16 } from "@/components/ui/typography";
-import { Slider } from "@/components/ui/slider";
 import AIEngineStatusTGSSlider from "./AIEngineStatusTGSSlider";
 import AIEngineStatusTGSDetail from "./AIEngineStatusTGSDetail";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { IconCustomGoal, IconBestTrade } from "@/components/ui/icon";
+import AIEngineStatusTGSCheck from "./AIEngineStatusTGSCheck";
+import { Text14 } from "@/components/ui/typography";
 
 export default function AIEngineStatusTGS() {
   return (
@@ -50,6 +50,36 @@ export default function AIEngineStatusTGS() {
               value="1:2.50"
               className="bg-picton-blue text-transparent bg-clip-text"
             />
+          </div>
+          <div className="flex items-start gap-4 self-stretch">
+            <AIEngineStatusTGSCheck
+              title="Risk Level"
+              switches={[
+                { label: "Low Risk", id: "low-risk" },
+                { label: "Mid Risk", id: "mid-risk" },
+                { label: "High Risk", id: "high-risk" },
+              ]}
+            />
+            <AIEngineStatusTGSCheck
+              title="Trading Type"
+              switches={[
+                { label: "Day Trade", id: "day-trade" },
+                { label: "Swing Trade", id: "swing-trade" },
+              ]}
+            />
+            <AIEngineStatusTGSCheck
+              title="Trading Version"
+              switches={[
+                { label: "Basic", id: "basic" },
+                { label: "Pro", id: "pro" },
+              ]}
+            />
+          </div>
+          <div className="flex items-start gap-4 self-stretch">
+            <div className="flex flex-col justify-center items-start gap-2 flex-[1_0_0]">
+              <Text14 className="self-stretch">Select Trading Pair</Text14>
+              
+            </div>
           </div>
         </TabsContent>
       </Tabs>
