@@ -266,6 +266,11 @@ body {
     #0276db 12.03%,
     #30ce73 53.91%
   );
+  --support-card-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
 }
 
 .dark {
@@ -412,6 +417,11 @@ body {
     #0276db 12.03%,
     #30ce73 53.91%
   );
+  --support-card-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
 }
 
 @layer base {
@@ -493,6 +503,9 @@ body {
   }
   .bg-landing-pfs-partner-gradient {
     background: var(--landing-pfs-partner-gradient);
+  }
+  .bg-support-card-gradient {
+    background: var(--support-card-gradient);
   }
   .hover\:bg-picton-blue-80:hover {
     background: linear-gradient(180deg, #40c8ff 0%, #1495ff 100%);
