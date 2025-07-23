@@ -31,7 +31,10 @@ export default function HomeScorePie({ score }: { score: number }) {
       .attr("width", width)
       .attr("height", height)
       .append("g")
-      .attr("transform", `translate(${width / 2}, ${height - (isMobile ? 10 : 20)})`);
+      .attr(
+        "transform",
+        `translate(${width / 2}, ${height - (isMobile ? 10 : 20)})`
+      );
 
     const pie = d3
       .pie<number>()
