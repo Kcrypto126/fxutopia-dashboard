@@ -14,7 +14,7 @@ export default function SupportFAQSidebar({
   setActiveTab: (tab: number) => void;
 }) {
   return (
-    <div className="flex w-[320px] p-5 flex-col items-center gap-5 rounded-[16px] border border-white/5 bg-card-main-dashboard-gradient">
+    <div className="flex w-full md:w-[320px] p-5 flex-col items-center gap-5 rounded-[16px] border border-white/5 bg-card-main-dashboard-gradient">
       <div className="flex flex-col items-start gap-2 self-stretch">
         {FAQS.map((faq, index) => (
           <div

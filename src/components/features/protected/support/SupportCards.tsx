@@ -12,7 +12,7 @@ import { Text16 } from "@/components/ui/typography";
 
 export default function SupportCards() {
   return (
-    <div className="flex items-start gap-5 self-stretch">
+    <div className="flex items-start gap-5 self-stretch flex-wrap">
       <SupportCard
         title="Instant Messaging"
         description="Reach us quickly via Telegram or WhatsApp."
