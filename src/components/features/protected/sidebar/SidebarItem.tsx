@@ -33,9 +33,7 @@ const SidebarItem = memo(function SidebarItem({
         ) : (
           <item.icon width={24} height={24} />
         )}
-        <SidebarItemText>
-          {item.title}
-        </SidebarItemText>
+        <SidebarItemText>{item.title}</SidebarItemText>
         {isActive && (
           <div className="absolute right-0 top-1/2 -translate-y-1/2">
             <div className="w-1 h-5 rounded-l-[4px] rounded-r-none bg-popular-gradient"></div>
