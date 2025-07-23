@@ -14,7 +14,7 @@ export default function Navbar({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "flex flex-end items-center gap-2 self-stretch flex-[1_0_0] select-none",
+        "flex flex-end items-center gap-2 self-stretch select-none",
         className
       )}
     >

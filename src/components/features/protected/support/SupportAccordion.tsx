@@ -18,7 +18,7 @@ export default function SupportAccordion({ activeTab }: { activeTab: number }) {
       defaultValue={`item-${activeTab}`}
     >
       {FAQS[activeTab].faq.map((faq, index) => (
-        <AccordionItem value={`item-${index + 1}`} key={index}>
+        <AccordionItem value={`item-${index}`} key={index}>
           <AccordionTrigger>
             <Text18>{faq.question}</Text18>
           </AccordionTrigger>
