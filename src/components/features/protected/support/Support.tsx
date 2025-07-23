@@ -1,16 +1,14 @@
 import React from "react";
 
 import ProtectedContentContainer from "../ProtectedContentContainer";
-import SupportCard from "./SupportCard";
+import SupportCards from "./SupportCards";
+import SupportFAQ from "./SupportFAQ";
 
 export default function Support() {
   return (
     <ProtectedContentContainer>
-      <div className="flex items-start gap-5 self-stretch">
-        <SupportCard />
-        <SupportCard />
-        <SupportCard />
-      </div>
+      <SupportCards />
+      <SupportFAQ />
     </ProtectedContentContainer>
   );
 }
