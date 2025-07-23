@@ -69,7 +69,7 @@ export default function AIEngineToolsNIPCardAI() {
         </div>
       </div>
       <Input
-        placeholder="Enter your custom goal"
+        placeholder="Type Message"
         className="gap-3 p-3 border-none"
         backIcon={
           <div className="flex items-center gap-3">
