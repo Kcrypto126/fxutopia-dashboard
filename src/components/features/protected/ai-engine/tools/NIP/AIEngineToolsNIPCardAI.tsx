@@ -25,7 +25,7 @@ export default function AIEngineToolsNIPCardAI() {
         icon={<IconNIP width={20} height={20} />}
       />
       <div className="flex items-start gap-2.5 self-stretch">
-        <HomeUptrendImage size={24} />
+        <HomeUptrendImage className="w-6 h-6" />
         <div className="flex flex-col items-start gap-2 flex-[1_0_0]">
           <div className="flex justify-between items-center self-stretch">
             <Text16 className="font-[700]">BTC/USDT</Text16>

@@ -14,7 +14,7 @@ export default function SupportAccordion({ activeTab }: { activeTab: number }) {
     <Accordion
       type="single"
       collapsible
-      className="flex flex-col gap-2 flex-[1_0_0]"
+      className="flex flex-col gap-2 self-stretch flex-[1_0_0]"
       defaultValue={`item-${activeTab}`}
     >
       {FAQS[activeTab].faq.map((faq, index) => (

@@ -2,10 +2,15 @@ import React from "react";
 import Image from "next/image";
 
 import LandingUptrendImage from "@/public/images/landing-uptrend.png";
+import { cn } from "@/lib/utils";
 
-export default function HomeUptrendImage({ size = 40 }: { size?: number }) {
+export default function HomeUptrendImage({
+  className,
+}: {
+  className?: string;
+}) {
   return (
-    <div className={`relative w-[${size}px] h-[${size}px]`}>
+    <div className={cn("relative w-10 h-10", className)}>
       <div className="absolute inset-0 rounded-full blur-[6.15px] bg-gray-300">
         <Image src={LandingUptrendImage} alt="" priority fill />
       </div>

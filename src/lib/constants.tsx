@@ -307,7 +307,7 @@ export const FAQS = [
     category: "Orders & Billing",
     faq: [
       {
-        question: "What is Fxee?",
+        question: "What is Fxee? Why Fxee? How does it work?",
         answer: "Fxee is a platform that allows you to trade forex and CFDs.",
       },
     ],
