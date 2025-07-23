@@ -1,8 +1,6 @@
 import { PlanType } from "@/types/common";
 import {
-  IconAddOns,
   IconAIBrain,
-  IconCardPT,
   IconEye,
   IconFibo,
   IconLineChart,
@@ -284,5 +282,61 @@ export const proToolsData = [
     icon: <IconBox width={20} height={20} />,
     title: "Market Mind",
     isPro: true,
+  },
+];
+
+export const FAQS = [
+  {
+    category: "General",
+    faq: [
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+    ],
+  },
+  {
+    category: "Orders & Billing",
+    faq: [
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+    ],
+  },
+  {
+    category: "Platforms",
+    faq: [
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+    ],
+  },
+  {
+    category: "Rules",
+    faq: [
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+    ],
+  },
+  {
+    category: "Payout",
+    faq: [
+      {
+        question: "What is Fxee?",
+        answer: "Fxee is a platform that allows you to trade forex and CFDs.",
+      },
+    ],
   },
 ];
