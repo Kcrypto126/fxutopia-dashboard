@@ -1,5 +1,5 @@
-import React from "react";
+import Support from "@/components/features/protected/support/Support";
 
 export default function page() {
-  return <div></div>;
+  return <Support />;
 }
