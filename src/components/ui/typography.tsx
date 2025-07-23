@@ -434,7 +434,7 @@ export const TextWarning = ({ children, className }: TypographyProps) => {
   return (
     <span
       className={cn(
-        "text-[#F59D31] liga font-regular font-medium select-none",
+        "text-warning liga font-regular font-medium select-none",
         className
       )}
     >

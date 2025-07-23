@@ -1,5 +1,9 @@
 import React from "react";
+
 import AIEngineToolsNIPCardContainer from "./AIEngineToolsNIPCardContainer";
+import HomeUptrendImage from "@/components/features/protected/home/HomeUptrendImage";
+import AIEngineToolsNIPCardHead from "./AIEngineToolsNIPCardHead";
+import AIEngineToolsNIPCardAIBadge from "./AIEngineToolsNIPCardAIBadge";
 import {
   IconAIBrain,
   IconAsteroid,
@@ -10,18 +14,16 @@ import {
   IconTradeUp,
 } from "@/components/ui/icon";
 import { Text12, Text14, Text16 } from "@/components/ui/typography";
-import HomeUptrendImage from "@/components/features/protected/home/HomeUptrendImage";
-import AIEngineToolsNIPCardAIBadge from "./AIEngineToolsNIPCardAIBadge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 export default function AIEngineToolsNIPCardAI() {
   return (
     <AIEngineToolsNIPCardContainer className="border-none border-green-gradient bg-green-radial-gradient">
-      <div className="flex items-center gap-2 self-stretch">
-        <IconNIP width={20} height={20} />
-        <Text16 className="flex-[1_0_0]">News Impact Predictor</Text16>
-      </div>
+      <AIEngineToolsNIPCardHead
+        title="News Impact Predictor"
+        icon={<IconNIP width={20} height={20} />}
+      />
       <div className="flex items-start gap-2.5 self-stretch">
         <HomeUptrendImage size={24} />
         <div className="flex flex-col items-start gap-2 flex-[1_0_0]">
