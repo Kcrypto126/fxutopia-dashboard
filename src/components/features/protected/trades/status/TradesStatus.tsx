@@ -6,7 +6,7 @@ import TradesStatusRE from "./TradesStatusRE";
 
 export default function TradesStatus() {
   return (
-    <div className="flex items-center gap-5 self-stretch">
+    <div className="flex flex-col md:flex-row items-center gap-5 self-stretch">
       <TradesStatusOT />
       <TradesStatusUP />
       <TradesStatusRE />
