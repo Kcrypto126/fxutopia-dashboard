@@ -17,7 +17,7 @@ export default function CopyTradingAccount({
   return (
     <div
       className={cn(
-        "relative flex flex-col items-center gap-4 flex-[1_0_0] p-6 rounded-[16px] border border-white/3 bg-dark-radial-gradient bg-green-radial-gradient-0 transition-all duration-300",
+        "relative flex flex-col items-center gap-4 flex-[1_0_0] p-6 rounded-[16px] border border-white/3 bg-dark-radial-gradient transition-all duration-300",
         isSelected &&
           "border-none border-green-gradient bg-green-radial-gradient"
       )}
@@ -36,8 +36,8 @@ export default function CopyTradingAccount({
           {isSelected && <IconCheck width={20} height={20} />}
         </Button>
       </div>
-      <div className="absolute bottom-0 right-20 left-20">
-        <div className="h-[4px] w-full rounded-r bg-popular-gradient"></div>
+      <div className="absolute bottom-0">
+        <div className="h-[4px] w-[300px] rounded-r bg-popular-gradient"></div>
       </div>
     </div>
   );
