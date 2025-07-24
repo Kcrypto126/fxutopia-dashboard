@@ -7,7 +7,7 @@ import CopyTradingAccount from "./CopyTradingAccount";
 export default function CopyTradingAccounts() {
   const [selectedAccount, setSelectedAccount] = useState<string>("virtual");
   return (
-    <div className="flex justify-center items-start gap-4.5 self-stretch">
+    <div className="flex flex-col db:flex-row justify-center items-start gap-4.5 self-stretch">
       <CopyTradingAccount
         title="Virtual Trading Environment"
         price="$0"

@@ -10,7 +10,7 @@ import Image from "next/image";
 
 export default function CopyTradingBenefits() {
   return (
-    <div className="flex justify-center items-start gap-4 p-6 self-stretch rounded-[16px] border border-white/3 bg-dark-radial-gradient">
+    <div className="flex flex-col-reverse lg:flex-row justify-center items-center lg:items-start gap-4 p-6 self-stretch rounded-[16px] border border-white/3 bg-dark-radial-gradient">
       <div className="flex flex-col items-center gap-5 flex-[1_0_0]">
         <Text24 className="self-stretch">
           Benefits of Broker Backed Simulation Account
@@ -24,7 +24,7 @@ export default function CopyTradingBenefits() {
           ))}
         </div>
       </div>
-      <div className="w-[560px] h-[460px] relative">
+      <div className="w-[400px] h-[300px] sm:w-[560px] sm:h-[460px] relative">
         <div className="absolute inset-0 ">
           <Image
             src={BrokerBenefitImage}
