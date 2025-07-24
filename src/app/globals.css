@@ -108,6 +108,11 @@ body {
       rgba(255, 255, 255, 0.01) 100%
     ),
     #0d0d0d;
+  --alert-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(153, 153, 153, 0.05) 100%
+  );
   --picton-blue: linear-gradient(180deg, #15b0f8 0%, #0276db 100%);
   --button-gradient: linear-gradient(
     180deg,
@@ -317,6 +322,11 @@ body {
       rgba(255, 255, 255, 0.01) 100%
     ),
     #0d0d0d;
+  --alert-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(153, 153, 153, 0.05) 100%
+  );
   --picton-blue: linear-gradient(180deg, #15b0f8 0%, #0276db 100%);
   --button-gradient: linear-gradient(
     180deg,
@@ -485,6 +495,9 @@ body {
   }
   .bg-hero-card-gradient {
     background: var(--hero-card-gradient);
+  }
+  .bg-alert-gradient {
+    background: var(--alert-gradient);
   }
   .bg-landing-card-green-gradient {
     background: var(--landing-card-green-gradient);

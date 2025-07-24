@@ -17,7 +17,7 @@ export default function CopyTradingBenefits() {
         </Text24>
         <div className="flex flex-col items-start gap-2.5 self-stretch">
           {ACCOUNT_TYPES[1].items.map((item, index) => (
-            <div className="flex items-center gap-2.5 self-stretch" key={index}>
+            <div className="flex items-start gap-2.5 self-stretch" key={index}>
               <IconCheckCircle width={22} height={22} />
               <Text16 className="font-[400] flex-[1_0_0]">{item}</Text16>
             </div>
