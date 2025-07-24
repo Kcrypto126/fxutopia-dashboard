@@ -14,10 +14,10 @@ interface PortfolioChartProps {
   height?: number;
 }
 
-export default function HomePortfolioChart({ 
-  data, 
-  width = 350, 
-  height = 200 
+export default function HomePortfolioChart({
+  data,
+  width = 350,
+  height = 200,
 }: PortfolioChartProps) {
   const svgRef = useRef<SVGSVGElement>(null);
 
@@ -34,7 +34,7 @@ export default function HomePortfolioChart({
     { date: new Date("2024-09-01"), value: 22800 },
     { date: new Date("2024-10-01"), value: 23500 },
     { date: new Date("2024-11-01"), value: 24200 },
-    { date: new Date("2024-12-01"), value: 24982 }
+    { date: new Date("2024-12-01"), value: 24982 },
   ];
 
   const chartData = data || defaultData;
@@ -94,13 +94,13 @@ export default function HomePortfolioChart({
     gradient
       .append("stop")
       .attr("offset", "0%")
-      .attr("stop-color", "#3EDC81")
+      .attr("stopColor", "#3EDC81")
       .attr("stop-opacity", 0.3);
 
     gradient
       .append("stop")
       .attr("offset", "100%")
-      .attr("stop-color", "#3EDC81")
+      .attr("stopColor", "#3EDC81")
       .attr("stop-opacity", 0.05);
 
     // Add area
@@ -130,7 +130,7 @@ export default function HomePortfolioChart({
       .attr("opacity", 0)
       .on("mouseover", function (event, d) {
         d3.select(this).attr("opacity", 1);
-        
+
         // Tooltip
         const tooltip = g
           .append("g")
@@ -162,7 +162,9 @@ export default function HomePortfolioChart({
     // Add axes
     g.append("g")
       .attr("transform", `translate(0,${innerHeight})`)
-      .call(d3.axisBottom(xScale).tickFormat((d) => d3.timeFormat("%b")(d as Date)))
+      .call(
+        d3.axisBottom(xScale).tickFormat((d) => d3.timeFormat("%b")(d as Date))
+      )
       .selectAll("text")
       .attr("fill", "currentColor")
       .attr("font-size", "10px");
@@ -177,7 +179,6 @@ export default function HomePortfolioChart({
     g.selectAll(".domain, .tick line")
       .attr("stroke", "currentColor")
       .attr("opacity", 0.2);
-
   }, [chartData, width, height]);
 
   return (
@@ -190,4 +191,4 @@ export default function HomePortfolioChart({
       />
     </div>
   );
-} 
+}

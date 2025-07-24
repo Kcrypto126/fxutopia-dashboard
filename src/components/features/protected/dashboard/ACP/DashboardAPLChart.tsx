@@ -111,13 +111,13 @@ export default function DashboardAPLChart({
     gradient
       .append("stop")
       .attr("offset", "0%")
-      .attr("stop-color", "#3EDC81")
+      .attr("stopColor", "#3EDC81")
       .attr("stop-opacity", 0.4);
 
     gradient
       .append("stop")
       .attr("offset", "100%")
-      .attr("stop-color", "#3EDC81")
+      .attr("stopColor", "#3EDC81")
       .attr("stop-opacity", 0.1);
 
     // Add area with smooth animation

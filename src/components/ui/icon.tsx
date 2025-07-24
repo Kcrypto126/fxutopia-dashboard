@@ -5183,10 +5183,29 @@ export function IconInfoFill({ width, height, ...props }: IconProps) {
           y2="17.5"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-color="#15B0F8" />
-          <stop offset="1" stop-color="#0276DB" />
+          <stop stopColor="#15B0F8" />
+          <stop offset="1" stopColor="#0276DB" />
         </linearGradient>
       </defs>
+    </svg>
+  );
+}
+
+export function IconFilter({ width, height, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={width}
+      height={height}
+      viewBox="0 0 20 20"
+      fill="none"
+      {...props}
+    >
+      <path
+        d="M8.5 14.5H11.5V13H8.5V14.5ZM3.25 5.5V7H16.75V5.5H3.25ZM5.5 10.75H14.5V9.25H5.5V10.75Z"
+        fill="white"
+        fillOpacity="0.6"
+      />
     </svg>
   );
 }
