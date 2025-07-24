@@ -10,7 +10,7 @@ import React from "react";
 export default function PerformanceSettingSelect() {
   return (
     <Select>
-      <SelectTrigger className="border border-white/5">
+      <SelectTrigger className="border border-white/5 w-full">
         <SelectValue placeholder="Select Account" />
       </SelectTrigger>
       <SelectContent>
