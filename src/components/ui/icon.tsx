@@ -5209,3 +5209,21 @@ export function IconFilter({ width, height, ...props }: IconProps) {
     </svg>
   );
 }
+
+export function IconEdit({ width, height, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={width}
+      height={height}
+      viewBox="0 0 21 20"
+      fill="none"
+      {...props}
+    >
+      <path
+        d="M5.97749 12.9996L13.584 5.39307L12.5235 4.33257L4.91699 11.9391V12.9996H5.97749ZM6.59924 14.4996H3.41699V11.3173L11.9932 2.74107C12.1339 2.60047 12.3246 2.52148 12.5235 2.52148C12.7224 2.52148 12.9131 2.60047 13.0537 2.74107L15.1755 4.86282C15.3161 5.00347 15.3951 5.1942 15.3951 5.39307C15.3951 5.59195 15.3161 5.78268 15.1755 5.92332L6.59924 14.4996ZM3.41699 15.9996H16.917V17.4996H3.41699V15.9996Z"
+        fill="white"
+      />
+    </svg>
+  );
+}

@@ -1,14 +1,19 @@
 "use client";
 
 import React from "react";
+
 import CurrencyToCryptoPairConverter from "@/components/features/CurrencyToCryptoPairConverter";
-import { Text12, Text14, Text16, Text24 } from "@/components/ui/typography";
-import { IconTradeUp } from "@/components/ui/icon";
 import PerformanceHistoryContentCardItem from "./PerformanceHistoryContentCardItem";
+import { Text12, Text14, Text16, Text24 } from "@/components/ui/typography";
+import { IconEdit, IconTradeUp } from "@/components/ui/icon";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 
-export default function PerformanceHistoryContentCard() {
+export default function PerformanceHistoryContentCard({
+  isOpen,
+}: {
+  isOpen: boolean;
+}) {
   return (
     <div className="flex flex-col items-start gap-2.5 shadow-subtle">
       <div className="flex items-center gap-2.5">
@@ -51,11 +56,12 @@ export default function PerformanceHistoryContentCard() {
       </div>
       <Separator className="bg-transparent" />
       <div className="flex items-start gap-2.5 self-stretch">
-        <Button variant="fancy" className="flex-[1_0_0]">
+        <Button variant="fancy" className="flex-[1_0_0]" disabled={!isOpen}>
+          <IconEdit width={20} height={20} />
           Edit
         </Button>
-        <Button variant="danger" className="flex-[1_0_0]">
-          Close Trade
+        <Button variant={isOpen ? "danger" : "green"} className="flex-[1_0_0]">
+          {isOpen ? "Close Trade" : "Open Trade"}
         </Button>
       </div>
     </div>

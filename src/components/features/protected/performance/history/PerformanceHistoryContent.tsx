@@ -7,9 +7,16 @@ export default function PerformanceHistoryContent() {
   return (
     <TabsContent
       value="all"
-      className="grid grid-cols-3 items-start gap-[20px_40px] self-stretch"
+      className="grid grid-cols-3 items-start gap-[40px_20px] self-stretch"
     >
-      <PerformanceHistoryContentCard />
+      <PerformanceHistoryContentCard isOpen={true} />
+      <PerformanceHistoryContentCard isOpen={false} />
+      <PerformanceHistoryContentCard isOpen={true} />
+      <PerformanceHistoryContentCard isOpen={false} />
+      <PerformanceHistoryContentCard isOpen={true} />
+      <PerformanceHistoryContentCard isOpen={false} />
+      <PerformanceHistoryContentCard isOpen={true} />
+      <PerformanceHistoryContentCard isOpen={false} />
     </TabsContent>
   );
 }
