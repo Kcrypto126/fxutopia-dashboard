@@ -1,10 +1,8 @@
 import React from "react";
 
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Input } from "@/components/ui/input";
-import { IconFilter, IconSearch } from "@/components/ui/icon";
-import { Button } from "@/components/ui/button";
+import { Tabs } from "@/components/ui/tabs";
 import PerformanceHistoryFilter from "./PerformanceHistoryFilter";
+import PerformanceHistoryContent from "./PerformanceHistoryContent";
 
 export default function PerformanceHistory() {
   return (
@@ -13,6 +11,7 @@ export default function PerformanceHistory() {
       defaultValue="all"
     >
       <PerformanceHistoryFilter />
+      <PerformanceHistoryContent />
     </Tabs>
   );
 }
