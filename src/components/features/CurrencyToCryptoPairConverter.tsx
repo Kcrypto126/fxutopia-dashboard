@@ -1,6 +1,7 @@
 import React from "react";
 
 import { TokenIcon } from "@web3icons/react";
+import { US } from "country-flag-icons/react/1x1";
 
 export default function CurrencyToCryptoPairConverter({
   currency,
@@ -14,12 +15,21 @@ export default function CurrencyToCryptoPairConverter({
 
   if (tokens[1] === "usd") {
     return (
-      <TokenIcon
-        symbol={tokens[0]}
-        size={size}
-        variant="background"
-        className="rounded-full"
-      />
+      <div
+        className="relative shrink-0"
+        style={{ width: `${size}px`, height: `${size}px` }}
+      >
+        <US
+          style={{ width: `${subSize}px`, height: `${subSize}px` }}
+          className="absolute top-0 left-0 rounded-full"
+        />
+        <TokenIcon
+          symbol={tokens[0]}
+          size={subSize}
+          variant="background"
+          className={`absolute bottom-0 right-0 rounded-full`}
+        />
+      </div>
     );
   }
 
