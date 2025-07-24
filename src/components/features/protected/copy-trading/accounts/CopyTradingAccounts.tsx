@@ -1,21 +1,25 @@
-import React from "react";
-import { Button } from "@/components/ui/button";
-import { Text24 } from "@/components/ui/typography";
+"use client";
+
+import React, { useState } from "react";
+
+import CopyTradingAccount from "./CopyTradingAccount";
 
 export default function CopyTradingAccounts() {
+  const [selectedAccount, setSelectedAccount] = useState<string>("virtual");
   return (
     <div className="flex justify-center items-start gap-4.5 self-stretch">
-      <div className="flex flex-col items-center gap-4 flex-[1_0_0] p-6 rounded-[16px] border border-white/3 bg-dark-radial-gradient">
-        <div className="flex flex-col items-center gap-5 self-stretch">
-          <div className="flex flex-col items-center gap-2.5 self-stretch">
-            <Text24 className="self-stretch text-center">
-              Broker Backed Simulation Account
-            </Text24>
-            <Text24 className="self-stretch text-center">$199/month</Text24>
-          </div>
-          <Button></Button>
-        </div>
-      </div>
+      <CopyTradingAccount
+        title="Virtual Trading Environment"
+        price="$0"
+        isSelected={selectedAccount === "virtual"}
+        onSelect={() => setSelectedAccount("virtual")}
+      />
+      <CopyTradingAccount
+        title="Broker Backed Simulation Account"
+        price="$199/month"
+        isSelected={selectedAccount === "broker"}
+        onSelect={() => setSelectedAccount("broker")}
+      />
     </div>
   );
 }
