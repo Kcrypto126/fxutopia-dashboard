@@ -340,3 +340,36 @@ export const FAQS = [
     ],
   },
 ];
+
+export const COPY_TRADING_HOW_TO = [
+  {
+    title: "Set Up Your Copy Trade Account",
+    description:
+      "Create or log into your trading account and choose the Copy Trading option. Select your account type (Demo or Live), set your base currency, and fund your account.",
+  },
+  {
+    title: "Choose a Strategy Provider",
+    description:
+      "Browse through the list of experienced traders or strategy providers. Review their past performance, risk level, success rate, and trading style. Pick one that aligns with your goals.",
+  },
+  {
+    title: "Set Your Risk Preferences",
+    description:
+      "Customize your copy settings — define how much of your capital you want to allocate, set stop-loss levels, maximum drawdown limits, and whether you want to copy all trades or only specific types.",
+  },
+  {
+    title: "Start Copying",
+    description:
+      "Once your settings are configured, hit Start Copying. Trades from the selected strategy provider will be mirrored in your account in real-time.",
+  },
+  {
+    title: "Monitor & Manage",
+    description:
+      "Use your dashboard to track performance, pause or stop copying at any time, switch providers, or manually close individual trades.",
+  },
+  {
+    title: "Withdraw Profits or Reinvest",
+    description:
+      "Profits are reflected in your account balance. You can choose to withdraw them or reinvest into other strategies to diversify your portfolio.",
+  },
+];

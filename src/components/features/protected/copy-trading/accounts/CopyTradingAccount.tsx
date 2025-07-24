@@ -36,9 +36,11 @@ export default function CopyTradingAccount({
           {isSelected && <IconCheck width={20} height={20} />}
         </Button>
       </div>
-      <div className="absolute bottom-0">
-        <div className="h-[4px] w-[300px] rounded-r bg-popular-gradient"></div>
-      </div>
+      {isSelected && (
+        <div className="absolute bottom-0">
+          <div className="h-[4px] w-[300px] rounded-r bg-popular-gradient"></div>
+        </div>
+      )}
     </div>
   );
 }
