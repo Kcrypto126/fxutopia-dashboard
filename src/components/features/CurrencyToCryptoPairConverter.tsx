@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 
 import { TokenIcon } from "@web3icons/react";
