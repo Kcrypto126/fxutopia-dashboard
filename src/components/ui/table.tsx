@@ -13,7 +13,7 @@ function Table({ className, ...props }: React.ComponentProps<"table">) {
       <table
         data-slot="table"
         className={cn(
-          "w-full caption-bottom text-[12px] sm:text-sm font-regular",
+          "w-full caption-top text-[12px] sm:text-sm font-regular",
           className
         )}
         {...props}
