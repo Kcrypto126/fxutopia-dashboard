@@ -12,7 +12,10 @@ function Table({ className, ...props }: React.ComponentProps<"table">) {
     >
       <table
         data-slot="table"
-        className={cn("w-full caption-bottom text-[12px] sm:text-sm font-regular", className)}
+        className={cn(
+          "w-full caption-bottom text-[12px] sm:text-sm font-regular",
+          className
+        )}
         {...props}
       />
     </div>
@@ -98,7 +101,10 @@ function TableCaption({
   return (
     <caption
       data-slot="table-caption"
-      className={cn("text-muted-foreground mt-4 text-[12px] sm:text-sm", className)}
+      className={cn(
+        "font-regular font-medium text-[16px] sm:text-[18px] text-left",
+        className
+      )}
       {...props}
     />
   );

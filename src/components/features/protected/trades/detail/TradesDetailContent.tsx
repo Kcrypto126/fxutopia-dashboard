@@ -46,7 +46,7 @@ export default function TradesDetailContent() {
   ];
   return (
     <TabsContent
-      className="grid grid-cols-4 items-start gap-[20px_14px] self-stretch"
+      className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-start gap-[20px_14px] self-stretch"
       value="all"
     >
       {items.map((item, index) => (

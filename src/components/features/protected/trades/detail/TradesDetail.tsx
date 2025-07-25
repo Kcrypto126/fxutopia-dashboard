@@ -1,8 +1,8 @@
 import React from "react";
 
 import TradesDetailFilter from "./TradesDetailFilter";
-import { Tabs } from "@/components/ui/tabs";
 import TradesDetailContent from "./TradesDetailContent";
+import { Tabs } from "@/components/ui/tabs";
 
 export default function TradesDetail() {
   return (

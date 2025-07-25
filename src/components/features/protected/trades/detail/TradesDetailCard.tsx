@@ -2,6 +2,7 @@ import React from "react";
 
 import { Text12, Text14, Text20 } from "@/components/ui/typography";
 import { cn } from "@/lib/utils";
+import { IconLogo2, IconLogo3, IconLogo4 } from "@/components/ui/icon";
 
 interface TradesDetailCardProps {
   icon: React.ReactNode;
@@ -27,10 +28,17 @@ export default function TradesDetailCard({
   return (
     <div
       className={cn(
-        "flex items-start gap-2.5 flex-[1_0_0] py-3.5 px-3 rounded-[10px] border border-white/3 bg-card-green-gradient",
-        isBalance && "border-none border-green-gradient bg-dark-green-linear"
+        "relative flex items-start gap-2.5 flex-[1_0_0] py-3.5 px-3 rounded-[10px] border border-white/3 bg-card-green-gradient overflow-hidden",
+        isBalance && "border-none border-green-gradient bg-trades-card-gradient"
       )}
     >
+      {isBalance && (
+        <IconLogo4
+          width={103}
+          height={137}
+          className="absolute top-[-5px] right-[-10px] opacity-10"
+        />
+      )}
       <div className="flex flex-col gap-7 items-start justify-between self-stretch flex-[1_0_0]">
         <div className="flex items-center gap-1.5">
           <div className="flex justify-center items-center p-2 rounded-[8px] bg-button-grey-gradient">

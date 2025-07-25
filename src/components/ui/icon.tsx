@@ -454,6 +454,7 @@ export function IconLogo4({ width, height, opacity, ...props }: IconProps) {
       width={width}
       height={height}
       viewBox="0 0 121 156"
+      preserveAspectRatio="none"
       fill="none"
       {...props}
     >
